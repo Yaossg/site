@@ -28,7 +28,7 @@ const FriendList = [
         "name": "45gfg9"
     },
     {
-        "avatar": "https://i.zapic.moe/static/192.png",
+        "avatar": "https://gravatar.com/avatar/f7404c122d1e3782cdfccc4d44235e64?size=256",
         "link": "https://blog.zapic.moe/",
         "name": "Zapic"
     },
@@ -213,7 +213,7 @@ const FriendList = [
         "no_back_edge": true
     },
     {
-        "avatar": "https://cos.aurora5090.com/astral_rider.png",
+        "avatar": "https://img2024.cnblogs.com/blog/3374738/202608/3374738-20260812022658832-2116184840.png",
         "link": "https://www.cnblogs.com/aurora5090",
         "name": "Akashi"
     },
@@ -227,6 +227,11 @@ const FriendList = [
         "avatar": "https://chongfe.github.io/assets/avatar.jpg",
         "link": "https://chongfe.github.io/",
         "name": "Rick5",
+    },
+    {
+        "avatar": "https://gravatar.com/avatar/953884ca91aa5db87f622a291524f7c913a263d64919787f77321d8a5600e680?size=256",
+        "link": "https://ltm.ink/",
+        "name": "ltm"
     }
 ]
 
@@ -236,7 +241,11 @@ function FriendCard({avatar, link, name, no_back_edge}) {
             <div className={link ? styles.card : styles.card_shadow}>
                 <a href={link ? link : undefined} target="_blank">
                     <div className={styles["friend-ship"]}>
-                        <img src={avatar ? avatar : "./img/no-avatar.svg"} height="100" width="100"/>
+                        <img
+                            referrerPolicy={avatar?.startsWith("https://img2024.cnblogs.com/") ? "no-referrer" : undefined}
+                            src={avatar ? avatar : "./img/no-avatar.svg"}
+                            height="100" width="100"
+                        />
                         <div>
                             <h1>{name}</h1>
                         </div>
