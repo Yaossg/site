@@ -232,6 +232,12 @@ const FriendList = [
         "avatar": "https://gravatar.com/avatar/953884ca91aa5db87f622a291524f7c913a263d64919787f77321d8a5600e680?size=256",
         "link": "https://ltm.ink/",
         "name": "ltm"
+    },
+    {
+        "avatar": "https://weavatar.com/avatar/75c55a45cadac8669a1c5e4943cda5ce?s=192&d=identicon",
+        "link": "https://blog.stapxs.cn/",
+        "name": "Stapxs",
+        "no_back_edge": true
     }
 ]
 
